@@ -46,7 +46,7 @@ Returns the Base Object ID that the Player Object uses.
 
 
 ***
-## Player Object Manipulation Functions & Callbacks  
+# Player Object Manipulation Functions & Callbacks  
   
   
 - **RemoveObjectFromDatabase()**    
@@ -203,7 +203,7 @@ Global: whether the object is global or not.
 Called when the player double clicks an object, or when the player clicks an object with another object and there is an scripted action to happen.
 
 ***
-## Object & Player Information
+# Object & Player Information
 
 - **CountObjectsInInventory()**    
 ObjectID: ID of the player object to check.    
